@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T23:39:53.720652+00:00",
+  "updated_at": "2026-12-08T05:48:41.046140+00:00",
   "seen": {
     "fe5142d4de127f610ac0083d04141285f04af84fb5bede2f350621c4ce413c86": {
       "title": "Summer Student Programme (Non-Member State Students)",
@@ -637,6 +637,12 @@
       "company": "EverAI",
       "url": "https://remoteok.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
       "first_seen": "2026-12-05T23:30:27.375470+00:00"
+    },
+    "d146b933567809b5ef897c4e93e7eab92631de9f0a955186fc218187a06ad417": {
+      "title": "Management & business development",
+      "company": "Medfocus International",
+      "url": "https://www.jobberman.com.gh/jobs/management-business-development",
+      "first_seen": "2026-12-08T05:48:41.046121+00:00"
     }
   }
 }
