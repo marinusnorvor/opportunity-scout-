@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T05:48:41.046140+00:00",
+  "updated_at": "2026-12-09T02:56:05.595190+00:00",
   "seen": {
     "fe5142d4de127f610ac0083d04141285f04af84fb5bede2f350621c4ce413c86": {
       "title": "Summer Student Programme (Non-Member State Students)",
@@ -643,6 +643,12 @@
       "company": "Medfocus International",
       "url": "https://www.jobberman.com.gh/jobs/management-business-development",
       "first_seen": "2026-12-08T05:48:41.046121+00:00"
+    },
+    "e9b62911606418818e6adc074b1ecf4286db857830d8d58dca7f53421ed38101": {
+      "title": "Junior Talent Recruiter",
+      "company": "Spiralyze",
+      "url": "https://remoteok.com/remote-jobs/remote-junior-talent-recruiter-spiralyze-1138709",
+      "first_seen": "2026-12-09T02:56:05.595171+00:00"
     }
   }
 }
