@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T21:36:40.563054+00:00",
+  "updated_at": "2026-12-29T01:18:07.543157+00:00",
   "seen": {
     "fe5142d4de127f610ac0083d04141285f04af84fb5bede2f350621c4ce413c86": {
       "title": "Summer Student Programme (Non-Member State Students)",
@@ -739,6 +739,12 @@
       "company": "Hertford International Christian School",
       "url": "https://www.jobberman.com.gh/jobs/research-teaching-training",
       "first_seen": "2026-12-26T21:07:24.637417+00:00"
+    },
+    "6494bca99947586ffdd7ac3c4e4d0546406ad4c0438844b5f8d02244ac36c7e9": {
+      "title": "Driver & transport services",
+      "company": "SOS-Hermann Gmeiner International College",
+      "url": "https://www.jobberman.com.gh/jobs/driver-transport-services",
+      "first_seen": "2026-12-29T01:18:07.543139+00:00"
     }
   }
 }
