@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T22:59:44.638226+00:00",
+  "updated_at": "2026-12-31T22:53:10.361123+00:00",
   "seen": {
     "fe5142d4de127f610ac0083d04141285f04af84fb5bede2f350621c4ce413c86": {
       "title": "Summer Student Programme (Non-Member State Students)",
@@ -745,6 +745,12 @@
       "company": "SOS-Hermann Gmeiner International College",
       "url": "https://www.jobberman.com.gh/jobs/driver-transport-services",
       "first_seen": "2026-12-29T01:18:07.543139+00:00"
+    },
+    "bc1948af4ac31a3b16c6ed4a261a01c6335b56b99d67911ee477ac59cb6bb838": {
+      "title": "Sales",
+      "company": "Pioneers International Academy",
+      "url": "https://www.jobberman.com.gh/jobs/sales",
+      "first_seen": "2026-12-31T22:53:10.361107+00:00"
     }
   }
 }
